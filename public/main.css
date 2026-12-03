@@ -1,0 +1,181 @@
+.frame {
+    width:100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color:  #e5e5ee; 
+}
+
+/* =====MAIN FRAME=====*/
+.frame .main-frame {
+    position: relative;
+    width:1321px;
+    height:1440px;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    margin-top: 2px;
+    background-color: #c2c2e9;
+}
+
+/* ======LEFT======= */
+.main-frame .left {
+    position:relative;
+    width:305px;
+    height:1321px;
+    margin-left: 30px;
+    background-color: white;
+}
+
+
+/*=====LEFT-PROFILE=====*/
+.main-frame .left .left-profile {
+    position:relative;
+    width:221px;
+    height:253px;
+    margin:30px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.main-frame .left .left-profile .left-profile-pic {
+    position: relative;
+    width:156px;
+    height:135px;
+}
+.main-frame .left .left-profile .left-profile-name {
+    width: 64px;
+    height: 20.85px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin:27px 0 0 0;
+    font-family: "Inter", sans-serif;
+    font-style: normal;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 123.6%;
+    text-align: left;
+    text-transform: capitalize;
+}
+.main-frame .left .left-profile .left-profile-job { 
+    position:relative;
+    width:148px;
+    height:24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    font-size: 15px;
+    line-height: 24px;
+    text-transform: capitalize;
+    color:#767676;
+}
+
+
+.main-frame .left .left-profile-icons{
+    position:relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin:20px 20px;
+    row-gap: 30px;
+
+}
+
+
+.main-frame .left .left-profile-icons .href {
+    text-decoration: none;
+    color:black;
+}
+.main-frame .left .left-profile-icons .icon {
+    position:relative;
+    width:40px;
+    height:40px;
+    border-radius: 50%;
+    background-color: #FFAB00;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/*=====LEFT-INFO=====*/
+.main-frame .left .left-info {
+    position:relative;
+    width:221px;
+    height:126px;
+    margin-left: 30px;
+    margin-right:54px;
+    background-color: aqua;
+}
+
+/*=====LEFT-LANG=====*/
+.main-frame .left .left-lang {
+    position:relative;
+    width:221px;
+    height:153px;
+    margin-left: 30px;
+    margin-right:54px;
+    background-color: aqua;
+}
+
+
+/*=====LEFT-SKILLS=====*/
+.main-frame .left .left-skills {
+    position:relative;
+    width:221px;
+    height:242px;
+    margin-left: 30px;
+    margin-right:54px;
+    background-color: aqua;
+}
+
+
+/*=====LEFT-EXTRA=====*/
+.main-frame .left .left-extra {
+    position:relative;
+    width:186px;
+    height:148px;
+    margin-left: 25px;
+    margin-right:45px;
+    background-color: aqua;
+}
+
+
+.marginer {
+    width:220px;
+    height:0px;
+    position:relative;
+    margin: 39px 55px 25px 30px;
+    border: 1.5px solid #f0f0f6;
+
+}
+
+ .main-frame .mid {
+    position: relative;
+    width:970px;
+    height:1321px;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    margin-left:30px;
+    margin-right:25px;
+    background-color: white;
+}
+
+.main-frame .right {
+    position: relative;
+    width:108px;
+    height:1321px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 10px;
+    background-color: white;
+}
