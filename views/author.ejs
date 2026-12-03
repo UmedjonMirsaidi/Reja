@@ -53,11 +53,88 @@
                     </div>
                 </div>
                 <div class="marginer"></div>
-                <div class="left-info"></div>
+                <div class="left-info">
+                    <div class="info-row">
+                        <span class="info-label">Age:</span>
+                        <span class="info-value"><%= user.age%></span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Residence::</span>
+                        <span class="info-value"><%= user.residence%></span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Freelance:</span>
+                        <span class="info-value" style="color:green">Available</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Address:</span>
+                        <span class="info-alue"><%= user.address%></span>
+                    </div>
+                </div>
                 <div class="marginer"></div>
-                <div class="left-lang"></div>
+                 <div class="left-lang">
+                    <h3 class="lang-title">Languages</h3>
+                    <div class="lang-row">
+                        <span class="lang-name"><%= user.languages[0]%></span>
+                        <span class="lang-percent">100%</span>
+                    </div>
+                    <div class="border">
+                        <div class="fill" style="width:100%"></div>
+                    </div>
+                    <div class="lang-row">
+                        <span class="lang-name"><%= user.languages[1]%></span>
+                        <span class="lang-percent">100%</span>
+                    </div>
+                    <div class="border">
+                        <div class="fill" style="width:100%"></div>
+                    </div>
+                    <div class="lang-row">
+                        <span class="lang-name"><%= user.languages[2]%></span>
+                        <span class="lang-percent">80%</span>
+                    </div>
+                    <div class="border">
+                        <div class="fill" style="width:80%"></div>
+                    </div>
+                    <div class="lang-row">
+                        <span class="lang-name"><%= user.languages[3]%></span>
+                        <span class="lang-percent">40%</span>
+                    </div>
+                    <div class="border">
+                        <div class="fill" style="width:40%"></div>
+                    </div>                 
+                </div>
                 <div class="marginer"></div>
-                <div class="left-skills"></div>
+                <div class="left-skills">
+                    <h3 class="skills-title">Skills</h3>
+                    <div class="skills-row">
+                        <span class="skills-name"><%=user.skills[0]%></span>
+                        <span class="skills-percent">90%</span>
+                    </div>
+                    <div class="border">
+                        <div class="fill" style="width:90%"></div>
+                    </div>
+                    <div class="skills-row">
+                        <span class="skills-name"><%=user.skills[1]%></span>
+                        <span class="skills-percent">80%</span>
+                    </div>
+                    <div class="border">
+                        <div class="fill" style="width:80%"></div>
+                    </div>
+                    <div class="skills-row">
+                        <span class="skills-name"><%=user.skills[2]%></span>
+                        <span class="skills-percent">75%</span>
+                    </div>
+                    <div class="border">
+                        <div class="fill" style="width:75%"></div>
+                    </div>
+                    <div class="skills-row">
+                        <span class="skills-name"><%=user.skills[3]%></span>
+                        <span class="skills-percent">65%</span>
+                    </div>
+                    <div class="border">
+                        <div class="fill" style="width:65%"></div>
+                    </div>
+                </div>
                 <div class="marginer"></div>
                 <div class="left-extra"></div>
                 <div class="marginer"></div>    

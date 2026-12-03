@@ -75,10 +75,10 @@
     text-transform: capitalize;
     color:#767676;
 }
-
-
 .main-frame .left .left-profile-icons{
     position:relative;
+    width:238px ;
+    height: 22.792px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -87,8 +87,6 @@
     row-gap: 30px;
 
 }
-
-
 .main-frame .left .left-profile-icons .href {
     text-decoration: none;
     color:black;
@@ -112,29 +110,105 @@
     height:126px;
     margin-left: 30px;
     margin-right:54px;
-    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    gap:12px;
+}
+.main-frame .left .left-info .info-row {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.main-frame .left .left-info .info-label {
+    position:relative;
+    background-color: #FFAB00;
+    padding: 2px 8px;
 }
 
 /*=====LEFT-LANG=====*/
 .main-frame .left .left-lang {
     position:relative;
     width:221px;
-    height:153px;
+    height:197.5px;
     margin-left: 30px;
     margin-right:54px;
-    background-color: aqua;
+    
 }
-
+.main-frame .left .left-lang .lang-title {
+    width:95px;
+    height:22px;
+    position:relative;
+    font-family: "Inter";
+    font-style: Medium;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 123.6%;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: capitalize;
+}
+.main-frame .left .left-lang .lang-row{
+    position:relative;
+    width:221pxx;
+    height:25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: sans-serif;
+    font-size: 15px;
+    line-height: 24px;
+    text-transform: capitalize;
+    color:#767676;
+}
+.border{
+    height:6px;
+    border:1px solid #FFAB00;
+    border-color: 5px;
+    padding:1px;
+    border-radius: 30px;
+}
+.fill {
+    background-color: #FFAB00;
+    border-radius: 30px;
+    height:70%;
+    padding:2px 3px 2px 3px;
+}
 
 /*=====LEFT-SKILLS=====*/
 .main-frame .left .left-skills {
     position:relative;
     width:221px;
-    height:242px;
+    height:197.5px;
     margin-left: 30px;
     margin-right:54px;
-    background-color: aqua;
 }
+.main-frame .left .left-skills .skills-title {
+    width:45px;
+    height:22px;
+    font-family: "Inter";
+    font-style: Medium;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 123.6%;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: capitalize;
+}
+.main-frame .left .left-skills .skills-row {
+    position:relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width:221px;
+    height:25px;
+    font-family: sans-serif;
+    font-size: 15px;
+    line-height: 24px;
+    text-transform: capitalize;
+    color:#767676;
+}
+    
 
 
 /*=====LEFT-EXTRA=====*/
