@@ -159,15 +159,74 @@
             </div>
             <div class="mid">
                 <div class="mid-top"> 
+                    <div class="top-text">
+                        <h1 class="workplace"><%= user.workplace%></h1>
+                        <p class="top-p"><%= user.about_me%></p>
+                        <div class="button-icon">
+                            <img src="button-icon/button-icon.jpg" alt="There is a button icon in here.">
+                        </div>
+                    </div>
                     <div class="top-img">
                         <img src="images/mid-image.png" alt="There is an image in here">
                     </div>
+                    <div class="top-icons">
+                        <img class="icon-top icon-1" src="icon/circle-green.svg" alt="">
+                        <img class="icon-top icon-2" src="icon/circle-yellow.svg" alt="">
+                        <img class="icon-top icon-3" src="icon/sekunja-surx.svg" alt="">
+                        <img class="icon-top icon-4" src="icon/rectangle-blue.svg" alt="">
+                        <img class="icon-top icon-5" src="icon/rectangle-yellow.svg" alt="">
+                        <img class="icon-top icon-6" src="icon/circle-green-2.svg" alt="">
+                        <img class="icon-top icon-7" src="icon/circle-yellow-2.svg" alt="">
+                    </div>
                 </div>
-                <div class="mid-bottom"></div>
+                <div class="mid-bottom">
+                    <h3 class="my-services">My Services</h3>
+                    <p class="bottom-p"><%= user.service_desc%></p>
+                    <div class="boxes">
+                        <div class="box-1">
+                            <img class="bottom-icon" src="icon/coding.svg" alt="">
+                            <h4>Web Development</h4>
+                            <p class="bottom p2">Blog, E-Commerce</p>
+                        </div>
+                        <div class="box-2">
+                            <img class="bottom-icon" src="icon/illustration.svg" alt="">
+                            <h4>UI/UX Design</h4>
+                            <p class="bottom-p2">Mobile App,Website Design</p>
+                        </div>
+                        <div class="box-3">
+                            <img class="bottom-icon" src="icon/microphone.svg" alt="">
+                            <h4>Sound Design</h4>
+                            <p class="bottom-p2">Voice Over, Beat Making</p>
+                        </div>
+                        <div class="box-4">
+                            <img class="bottom-icon" src="icon/game-development.svg" alt="">
+                            <h4>Game Design</h4>
+                            <p class="bottom-p2">Character Design, Props % Objects</p>
+                        </div>
+                        <div class="box-5">
+                            <img class="bottom-icon" src="icon/photographer.svg" alt="">
+                            <h4>Phoyography</h4>
+                            <p class="bottom-p2">Portrait, Product Photography</p>
+                        </div>
+                        <div class="box-6">
+                            <h4>Advertising</h4>
+                            <p class="bottom-p2"><%=user.about_me%></p>
+                        </div>
+                    </div>
+                </div>
             </div>
             <div class="right">
-                <div class="right-1"></div>
-                <div class="right-2"></div>
+                <div class="right-1">
+                    <img class="right-top" src="icon/contrast.png" alt="">
+                </div>
+                <div class="right-2">
+                    <img class="right-bottom" src="icon/home.png" alt="">
+                    <img class="right-bottom" src="icon/blog.png" alt="">
+                    <img class="right-bottom" src="icon/cv.png" alt="">
+                    <img class="right-bottom" src="icon/services.png" alt="">
+                    <img class="right-bottom" src="icon/portfolio.png" alt="">
+                    <img class="right-bottom" src="icon/contact.png" alt="">
+                </div>
             </div>
         </div>
     </div>
