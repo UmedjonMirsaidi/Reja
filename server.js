@@ -31,7 +31,7 @@ app.post("/create-item", (req, res) => {
 });
 
 app.get("/", function (req, res){
-    res.render(`xarid`);
+    res.render(`reja`);
 });
 
 app.get("/author", (req, res)=>{
@@ -41,5 +41,5 @@ app.get("/author", (req, res)=>{
 const server = http.createServer(app);
 let PORT = 3000;
 server.listen(PORT, function(){
-    console.log(`The server is running successfully! PORT: ${PORT}.`);
+    console.log(`The server is running successfully! PORT: ${PORT}, https://localhost:${PORT}`);
 });

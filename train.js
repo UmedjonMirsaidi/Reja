@@ -1,15 +1,30 @@
-//========= MIT TASK-A ========
+//========= MIT TASK-B ========
 
-function counter(letter, word){
+function countDigits(digits){
     let count = 0;
-    for(const a of word) {
-        if(a===letter){
-            count++;
+    for (const i of digits){
+        if(i>=0 && i<=9){
+            count++
         }
     }
     return count;
 }
-console.log(counter('e', 'engineer'))
+console.log(countDigits("kahid829376"))
+
+
+
+//========= MIT TASK-A ========
+
+// function counter(letter, word){
+//     let count = 0;
+//     for(const a of word) {
+//         if(a===letter){
+//             count++;
+//         }
+//     }
+//     return count;
+// }
+// console.log(counter('e', 'engineer'))
 
 
 
@@ -99,7 +114,7 @@ console.log(counter('e', 'engineer'))
 
 
 
-//then/catch
+// //then/catch
 // console.log("passed here 0");
 // advice(6)
 // .then((data)=>{
