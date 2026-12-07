@@ -12,7 +12,6 @@ function countDigits(digits){
 console.log(countDigits("kahid829376"))
 
 
-
 //========= MIT TASK-A ========
 
 // function counter(letter, word){
