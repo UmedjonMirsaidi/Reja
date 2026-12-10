@@ -169,7 +169,6 @@
         }
     </style>
 </head>
-
     <body>
         <div class="container">
             <h1>My Purchase Cart</h1>
@@ -192,39 +191,33 @@
                         </button>
                     </div>
                 </form>
-            </div>
-
-            
-<ul id="item-list" class="list-group">
-    <% items.map(function(item) { %>
-        <li class="plan-item">
-
-            <span class="item-text">
-                <%= item.reja %>
-            </span>
-
-            <div class="item-actions">
-
-                <button
-                    data-id="<%= item._id %>"
-                    class="edit-me">
-                    Edit
-                </button>
-
-                <button
-                    data-id="<%= item._id %>"
-                    class="delete-me">
-                    Delete
-                </button>
-
-            </div>
-        </li>
-    <% }) %>
-</ul>
-
+            </div>           
+            <ul id="item-list" class="list-group">
+                <% items.map(function(item) { %>
+                    <li class="plan-item">
+                        <span class="item-text">
+                            <%= item.reja %>
+                        </span>
+                        <div class="item-actions">
+                            <button
+                                data-id="<%= item._id %>"
+                                class="edit-me">
+                                Edit
+                            </button>
+                            <button
+                                data-id="<%= item._id %>"
+                                class="delete-me">
+                                Delete
+                            </button>
+                        </div>
+                    </li>
+                <% }) %>
+            </ul>
             <button id="clean-all" class="clean-btn" type="button">
                 Delete All Plans
             </button>
         </div>
+        <script src="https://cdn.jsdelivr.net/npm/axios@1.20.0/dist/axios.min.js"></script>
+        <script src="/browser.js"></script>
     </body>
 </html>

@@ -1,15 +1,55 @@
-//========= MIT TASK-B ========
-
-function countDigits(digits){
-    let count = 0;
-    for (const i of digits){
-        if(i>=0 && i<=9){
-            count++
+//========= MIT TASK-C ========
+const moment = require ("moment")
+class Shop {
+    constructor(non, suv, palov){
+        this.non = non;
+        this.suv = suv;
+        this.palov = palov;
+    }
+    qoldiq(){
+        console.log(`Hozir ${moment().format('HH:mm')}da  ${this.non}ta non, ${this.suv}ta suv va ${this.palov}ta palov bor`)
+    }
+    sotish(mahsulot, miqdor){
+        if (this[mahsulot]>=miqdor){
+            this[mahsulot]-=miqdor;
+            console.log(`Hozir ${moment().format("HH:mm")}da ${miqdor}ta ${mahsulot} sotildi.`)
+            this.qoldiq()
+        }
+        else {
+            console.log(`Shuncha ${mahsulot}imiz yo'q!`)
         }
     }
-    return count;
+    qabul(mahsulot, miqdor){
+        this[mahsulot]+=miqdor;
+        console.log(`Hozir ${moment().format("HH:mm")}da ${miqdor}ta ${mahsulot} qabul qildik.`);
+        this.qoldiq()
+    }
 }
-console.log(countDigits("kahid829376"))
+const shop = new Shop( 3,5,6);
+shop.qoldiq()
+shop.sotish("non", 1)
+shop.qabul("suv", 2)
+
+
+
+
+
+
+
+
+
+//========= MIT TASK-B ========
+
+// function countDigits(digits){
+//     let count = 0;
+//     for (const i of digits){
+//         if(i>=0 && i<=9){
+//             count++
+//         }
+//     }
+//     return count;
+// }
+// console.log(countDigits("kahid829376"))
 
 
 //========= MIT TASK-A ========

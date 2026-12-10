@@ -15,6 +15,7 @@ fs.readFile("database/user.json", "utf8", (err, data) => {
 
 //MongoDB calling
 const db = require("./server").db();
+const mongodb = require ("mongodb");
 module.exports = app;
 // 1 Intro
 app.use(express.static("public"));
@@ -28,24 +29,44 @@ app.set("views", "views");
 app.set("view engine", "ejs");
 
 // 4 Routing Code
-
 app.post("/create-item", (req, res) => {
-    console.log("user entered /create-item")
-    console.log(req.body);
-
-    const new_reja = req.body.reja;
-
-    db.collection("plans")
-        .insertOne({ reja: new_reja })
-        .then(data => {
-            console.log(data);
-            res.end("Successfully added");
-        })
-        .catch(err => {
-            console.log(err);
-            res.end("Something went wrong");
-        });
+  const new_reja = req.body.reja;
+  db.collection("plans")
+    .insertOne({ reja: new_reja })
+    .then((data) => {
+      res.json({ _id: data.insertedId, reja: new_reja });
+    })
+    .catch((err) => {
+      console.log("Error", err);
+      res.status(500).json({ error: "something went wrong" });
+    });
 });
+
+app.post("/delete-me", (req, res) => {
+    const id = req.body.id;
+    db.collection("plans")
+      .deleteOne({_id: new mongodb.ObjectId(id)})
+      .then(()=>{
+        res.json({ state: "success" })
+      })
+      .catch((err)=>{
+        console.log("ERROR", err);
+        res.status(500).json({ state: "error"})
+      })
+})
+
+// app.post("/delete-me", (req, res) => {
+//   const id = req.body.id;
+//   db.collection("plans")
+//     .deleteOne({ _id: new ObjectId(id) })
+//     .then(() => {
+//       res.json({ state: "success" });
+//     })
+//     .catch((err) => {
+//       console.log("Error", err);
+//       res.status(500).json({ state: "error" });
+//     });
+// });
 
 app.get("/", function (req, res) {
     console.log("user entered /");
@@ -61,12 +82,10 @@ app.get("/", function (req, res) {
             res.end("Something went wrong");
         });
 });
-
-
 app.get("/author", (req, res) => {
     console.log("user entered /author");
     res.render("author", {user: user});
 });
 
 
-
+//"mongodb+srv://umidjonmirsaidov93_db_user:Vatanparvar42@cluster0.mg0scuw.mongodb.net/Reja";
