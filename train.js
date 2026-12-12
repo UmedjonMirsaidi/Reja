@@ -1,34 +1,50 @@
-//========= MIT TASK-C ========
-const moment = require ("moment")
-class Shop {
-    constructor(non, suv, palov){
-        this.non = non;
-        this.suv = suv;
-        this.palov = palov;
-    }
-    qoldiq(){
-        console.log(`Hozir ${moment().format('HH:mm')}da  ${this.non}ta non, ${this.suv}ta suv va ${this.palov}ta palov bor`)
-    }
-    sotish(mahsulot, miqdor){
-        if (this[mahsulot]>=miqdor){
-            this[mahsulot]-=miqdor;
-            console.log(`Hozir ${moment().format("HH:mm")}da ${miqdor}ta ${mahsulot} sotildi.`)
-            this.qoldiq()
-        }
-        else {
-            console.log(`Shuncha ${mahsulot}imiz yo'q!`)
-        }
-    }
-    qabul(mahsulot, miqdor){
-        this[mahsulot]+=miqdor;
-        console.log(`Hozir ${moment().format("HH:mm")}da ${miqdor}ta ${mahsulot} qabul qildik.`);
-        this.qoldiq()
-    }
+//========= MIT TASK-D ========
+// Ikkita parametra ega function tuzing, 
+// va functioning berilgan birinchi va ikkinchi parametr 
+// qiymatlari o'zaro to'liq mos kelsa true qiymat qaytarsin.
+// Masalan: checkContent("mitgroup", "gmtiprou") return true
+
+function checkContent(a,b){
+    let string1 = [...a];
+    let string2 = [...b];
+    string1.sort();
+    string2.sort();
+    if(string1.length === string2.length && string1.every((value, index) => value === string2[index])) {
+        return true;
+    } else return false;
 }
-const shop = new Shop( 3,5,6);
-shop.qoldiq()
-shop.sotish("non", 1)
-shop.qabul("suv", 2)
+console.log(checkContent("abcd", "cdab"))
+//========= MIT TASK-C ========
+// const moment = require ("moment")
+// class Shop {
+//     constructor(non, suv, palov){
+//         this.non = non;
+//         this.suv = suv;
+//         this.palov = palov;
+//     }
+//     qoldiq(){
+//         console.log(`Hozir ${moment().format('HH:mm')}da  ${this.non}ta non, ${this.suv}ta suv va ${this.palov}ta palov bor`)
+//     }
+//     sotish(mahsulot, miqdor){
+//         if (this[mahsulot]>=miqdor){
+//             this[mahsulot]-=miqdor;
+//             console.log(`Hozir ${moment().format("HH:mm")}da ${miqdor}ta ${mahsulot} sotildi.`)
+//             this.qoldiq()
+//         }
+//         else {
+//             console.log(`Shuncha ${mahsulot}imiz yo'q!`)
+//         }
+//     }
+//     qabul(mahsulot, miqdor){
+//         this[mahsulot]+=miqdor;
+//         console.log(`Hozir ${moment().format("HH:mm")}da ${miqdor}ta ${mahsulot} qabul qildik.`);
+//         this.qoldiq()
+//     }
+// }
+// const shop = new Shop(3,5,6);
+// shop.qoldiq()
+// shop.sotish("non", 1)
+// shop.qabul("suv", 2)
 
 
 

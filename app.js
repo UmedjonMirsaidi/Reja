@@ -29,46 +29,7 @@ app.set("views", "views");
 app.set("view engine", "ejs");
 
 // 4 Routing Code
-app.post("/create-item", (req, res) => {
-  const new_reja = req.body.reja;
-  db.collection("plans")
-    .insertOne({ reja: new_reja })
-    .then((data) => {
-      res.json({ _id: data.insertedId, reja: new_reja });
-    })
-    .catch((err) => {
-      console.log("Error", err);
-      res.status(500).json({ error: "something went wrong" });
-    });
-});
-
-app.post("/delete-me", (req, res) => {
-    const id = req.body.id;
-    db.collection("plans")
-      .deleteOne({_id: new mongodb.ObjectId(id)})
-      .then(()=>{
-        res.json({ state: "success" })
-      })
-      .catch((err)=>{
-        console.log("ERROR", err);
-        res.status(500).json({ state: "error"})
-      })
-})
-
-// app.post("/delete-me", (req, res) => {
-//   const id = req.body.id;
-//   db.collection("plans")
-//     .deleteOne({ _id: new ObjectId(id) })
-//     .then(() => {
-//       res.json({ state: "success" });
-//     })
-//     .catch((err) => {
-//       console.log("Error", err);
-//       res.status(500).json({ state: "error" });
-//     });
-// });
-
-app.get("/", function (req, res) {
+app.get("/",  (req, res) => {
     console.log("user entered /");
     db.collection("plans")
         .find()
@@ -82,10 +43,49 @@ app.get("/", function (req, res) {
             res.end("Something went wrong");
         });
 });
+
+app.post("/create-item", (req, res) => {
+  const new_reja = req.body.reja;
+  db.collection("plans")
+    .insertOne({ reja: new_reja })
+    .then((data) => {
+      res.json({ _id: data.insertedId, reja: new_reja });
+    })
+    .catch((err) => {
+      console.log("Error", err);
+      res.status(500).json({ error: "something went wrong" });
+    });
+});
+
+app.post("/edit-me", (req, res)=>{
+  const data = req.body;
+  console.log(data);
+  db.collection("plans").findOneAndUpdate(
+    {_id: new mongodb.ObjectId(data.id)},
+    {$set:{reja: data.new_input}},
+  function(err,data){
+    res.json({state: "success"})
+  })
+})
+
+app.post("/delete-me", (req, res) => {
+    const id = req.body.id;
+    db.collection("plans")
+      .deleteOne({_id: new mongodb.ObjectId(id)}, 
+      function(err, data){
+        res.json({state: "success"})
+      })  
+})
+
+app.post("/delete-all", (req, res) => {
+  if (req.body.delete_all){
+    db.collection("plans").deleteMany(function(){
+      res.json({state: "all removed"})
+    })
+  }
+})
+
 app.get("/author", (req, res) => {
     console.log("user entered /author");
     res.render("author", {user: user});
 });
-
-
-//"mongodb+srv://umidjonmirsaidov93_db_user:Vatanparvar42@cluster0.mg0scuw.mongodb.net/Reja";
