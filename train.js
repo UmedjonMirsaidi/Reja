@@ -1,19 +1,38 @@
-//========= MIT TASK-D ========
-// Ikkita parametra ega function tuzing, 
-// va functioning berilgan birinchi va ikkinchi parametr 
-// qiymatlari o'zaro to'liq mos kelsa true qiymat qaytarsin.
-// Masalan: checkContent("mitgroup", "gmtiprou") return true
+//========= MIT TASK-F ========
 
-function checkContent(a,b){
-    let string1 = [...a];
-    let string2 = [...b];
-    string1.sort();
-    string2.sort();
-    if(string1.length === string2.length && string1.every((value, index) => value === string2[index])) {
+function findDoublers(text) {
+  const seen = new Set();
+
+  for (const char of text.toLowerCase()) {
+    if (/\p{L}/u.test(char)) {       // letters only
+      if (seen.has(char)) {          // already seen this letter
         return true;
-    } else return false;
+      }
+      seen.add(char);
+    }
+  }
+
+  return false;
 }
-console.log(checkContent("abcd", "cdab"))
+
+console.log(findDoublers("hello")); // true
+console.log(findDoublers("Felix")); // false
+console.log(findDoublers("Anna"));  // true
+
+
+//========= MIT TASK-D ========
+
+// function checkContent(a,b){
+//     let string1 = [...a];
+//     let string2 = [...b];
+//     string1.sort();
+//     string2.sort();
+//     if(string1.length === string2.length && string1.every((value, index) => value === string2[index])) {
+//         return true;
+//     } else return false;
+// }
+// console.log(checkContent("abcd", "cdab"))
+ 
 //========= MIT TASK-C ========
 // const moment = require ("moment")
 // class Shop {
