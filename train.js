@@ -1,23 +1,43 @@
+
+//========= MIT TASK-k ========
+
+// Berilayotgan parametr tarkibida nechta unli harf bor ekanligini aniqlovchi function tuzing.
+// Masalan: countVowels("string") return 1
+
+function countVowels(word){
+  let count = 0;
+  for (const i of word)
+    if ( /[a,e,i,o,u]/i.test(i)){
+      count++
+    }
+    return count;
+}
+console.log(countVowels("AA"))
+
+
+
+
+
 //========= MIT TASK-F ========
 
-function findDoublers(text) {
-  const seen = new Set();
+// function findDoublers(text) {
+//   const seen = new Set();
 
-  for (const char of text.toLowerCase()) {
-    if (/\p{L}/u.test(char)) {       // letters only
-      if (seen.has(char)) {          // already seen this letter
-        return true;
-      }
-      seen.add(char);
-    }
-  }
+//   for (const char of text.toLowerCase()) {
+//     if (/\p{L}/u.test(char)) {       // letters only
+//       if (seen.has(char)) {          // already seen this letter
+//         return true;
+//       }
+//       seen.add(char);
+//     }
+//   }
 
-  return false;
-}
+//   return false;
+// }
 
-console.log(findDoublers("hello")); // true
-console.log(findDoublers("Felix")); // false
-console.log(findDoublers("Anna"));  // true
+// console.log(findDoublers("hello")); // true
+// console.log(findDoublers("Felix")); // false
+// console.log(findDoublers("Anna"));  // true
 
 
 //========= MIT TASK-D ========
